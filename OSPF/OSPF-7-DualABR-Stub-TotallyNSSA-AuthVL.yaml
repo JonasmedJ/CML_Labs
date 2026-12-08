@@ -1,0 +1,1588 @@
+annotations:
+- border_color: '#808080FF'
+  border_radius: 8
+  border_style: dashed
+  color: '#7FA64933'
+  rotation: 0
+  thickness: 1
+  type: rectangle
+  x1: -560.0
+  y1: -340.0
+  x2: 1120.0
+  y2: 500.0
+  z_index: 0
+- border_color: '#00000000'
+  border_style: solid
+  color: '#CC6677FF'
+  rotation: 0
+  text_bold: true
+  text_content: Area 0
+  text_font: monospace
+  text_italic: false
+  text_size: 12
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -554.0
+  y1: 134.0
+  z_index: 3
+- border_color: '#808080FF'
+  border_radius: 8
+  border_style: dashed
+  color: '#4FA3C733'
+  rotation: 0
+  thickness: 1
+  type: rectangle
+  x1: -560.0
+  y1: -540.0
+  x2: 220.0
+  y2: 200.0
+  z_index: 0
+- border_color: '#00000000'
+  border_style: solid
+  color: '#CC6677FF'
+  rotation: 0
+  text_bold: true
+  text_content: Area 1 (totally stubby)
+  text_font: monospace
+  text_italic: false
+  text_size: 12
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -554.0
+  y1: -366.0
+  z_index: 3
+- border_color: '#808080FF'
+  border_radius: 8
+  border_style: dashed
+  color: '#C7504F33'
+  rotation: 0
+  thickness: 1
+  type: rectangle
+  x1: 40.0
+  y1: -890.0
+  x2: 220.0
+  y2: 200.0
+  z_index: 0
+- border_color: '#00000000'
+  border_style: solid
+  color: '#CC6677FF'
+  rotation: 0
+  text_bold: true
+  text_content: Area 2 (totally NSSA)
+  text_font: monospace
+  text_italic: false
+  text_size: 12
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: 46.0
+  y1: -716.0
+  z_index: 3
+- border_color: '#808080FF'
+  border_radius: 8
+  border_style: dashed
+  color: '#8786CF33'
+  rotation: 0
+  thickness: 1
+  type: rectangle
+  x1: 340.0
+  y1: 260.0
+  x2: 220.0
+  y2: 200.0
+  z_index: 0
+- border_color: '#00000000'
+  border_style: solid
+  color: '#CC6677FF'
+  rotation: 0
+  text_bold: true
+  text_content: Area 3
+  text_font: monospace
+  text_italic: false
+  text_size: 12
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: 346.0
+  y1: 434.0
+  z_index: 3
+- border_color: '#808080FF'
+  border_radius: 8
+  border_style: dashed
+  color: '#E0A04033'
+  rotation: 0
+  thickness: 1
+  type: rectangle
+  x1: 340.0
+  y1: 610.0
+  x2: 220.0
+  y2: 200.0
+  z_index: 0
+- border_color: '#00000000'
+  border_style: solid
+  color: '#CC6677FF'
+  rotation: 0
+  text_bold: true
+  text_content: Area 4
+  text_font: monospace
+  text_italic: false
+  text_size: 12
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: 346.0
+  y1: 784.0
+  z_index: 3
+- border_color: '#00000000'
+  border_style: solid
+  color: '#2F86D6FF'
+  rotation: 0
+  text_bold: true
+  text_content: OSPF Lab 7 - DR Election, Dual-ABR Stub, Totally NSSA & MD5 VL
+  text_font: monospace
+  text_italic: false
+  text_size: 16
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -610.0
+  y1: -1130.0
+  z_index: 5
+- border_color: '#00000000'
+  border_style: solid
+  color: '#7D7D7DFF'
+  rotation: 0
+  text_bold: false
+  text_content: |-
+    ENARSI 300-410 exam topics:
+    1.10 a-d (OSPF neighbors & authentication, network/area/router types, virtual link, path preference), 1.5 (summarization)
+  text_font: monospace
+  text_italic: false
+  text_size: 11
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -610.0
+  y1: -1090.0
+  z_index: 5
+- border_color: '#00000000'
+  border_style: solid
+  color: '#2F86D6FF'
+  rotation: 0
+  text_bold: true
+  text_content: 10.70.0.0/24
+  text_font: monospace
+  text_italic: false
+  text_size: 11
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -294.0
+  y1: 9.0
+  z_index: 5
+- border_color: '#00000000'
+  border_style: solid
+  color: '#7D7D7DFF'
+  rotation: 0
+  text_bold: false
+  text_content: e0/0 .1
+  text_font: monospace
+  text_italic: false
+  text_size: 10
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -371.0
+  y1: 14.5
+  z_index: 5
+- border_color: '#00000000'
+  border_style: solid
+  color: '#7D7D7DFF'
+  rotation: 0
+  text_bold: false
+  text_content: e0/0
+  text_font: monospace
+  text_italic: false
+  text_size: 10
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -221.0
+  y1: 39.5
+  z_index: 5
+- border_color: '#00000000'
+  border_style: solid
+  color: '#2F86D6FF'
+  rotation: 0
+  text_bold: true
+  text_content: 10.70.0.0/24
+  text_font: monospace
+  text_italic: false
+  text_size: 11
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -144.0
+  y1: -116.0
+  z_index: 5
+- border_color: '#00000000'
+  border_style: solid
+  color: '#7D7D7DFF'
+  rotation: 0
+  text_bold: false
+  text_content: e0/0 .2
+  text_font: monospace
+  text_italic: false
+  text_size: 10
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -146.0
+  y1: -173.0
+  z_index: 5
+- border_color: '#00000000'
+  border_style: solid
+  color: '#7D7D7DFF'
+  rotation: 0
+  text_bold: false
+  text_content: e0/1
+  text_font: monospace
+  text_italic: false
+  text_size: 10
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -146.0
+  y1: -23.0
+  z_index: 5
+- border_color: '#00000000'
+  border_style: solid
+  color: '#2F86D6FF'
+  rotation: 0
+  text_bold: true
+  text_content: 10.70.0.0/24
+  text_font: monospace
+  text_italic: false
+  text_size: 11
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: 156.0
+  y1: -116.0
+  z_index: 5
+- border_color: '#00000000'
+  border_style: solid
+  color: '#7D7D7DFF'
+  rotation: 0
+  text_bold: false
+  text_content: e0/0 .3
+  text_font: monospace
+  text_italic: false
+  text_size: 10
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: 154.0
+  y1: -173.0
+  z_index: 5
+- border_color: '#00000000'
+  border_style: solid
+  color: '#7D7D7DFF'
+  rotation: 0
+  text_bold: false
+  text_content: e0/0
+  text_font: monospace
+  text_italic: false
+  text_size: 10
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: 154.0
+  y1: -23.0
+  z_index: 5
+- border_color: '#00000000'
+  border_style: solid
+  color: '#2F86D6FF'
+  rotation: 0
+  text_bold: true
+  text_content: 10.70.0.0/24
+  text_font: monospace
+  text_italic: false
+  text_size: 11
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: 306.0
+  y1: 9.0
+  z_index: 5
+- border_color: '#00000000'
+  border_style: solid
+  color: '#7D7D7DFF'
+  rotation: 0
+  text_bold: false
+  text_content: e0/0 .4
+  text_font: monospace
+  text_italic: false
+  text_size: 10
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: 379.0
+  y1: 14.5
+  z_index: 5
+- border_color: '#00000000'
+  border_style: solid
+  color: '#7D7D7DFF'
+  rotation: 0
+  text_bold: false
+  text_content: e0/1
+  text_font: monospace
+  text_italic: false
+  text_size: 10
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: 229.0
+  y1: 39.5
+  z_index: 5
+- border_color: '#00000000'
+  border_style: solid
+  color: '#7D7D7DFF'
+  rotation: 0
+  text_bold: false
+  text_content: e0/3
+  text_font: monospace
+  text_italic: false
+  text_size: 10
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -71.0
+  y1: 52.0
+  z_index: 5
+- border_color: '#00000000'
+  border_style: solid
+  color: '#7D7D7DFF'
+  rotation: 0
+  text_bold: false
+  text_content: e0/3
+  text_font: monospace
+  text_italic: false
+  text_size: 10
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: 79.0
+  y1: 52.0
+  z_index: 5
+- border_color: '#00000000'
+  border_style: solid
+  color: '#2F86D6FF'
+  rotation: 0
+  text_bold: true
+  text_content: 10.70.15.0/24
+  text_font: monospace
+  text_italic: false
+  text_size: 11
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -444.0
+  y1: -241.0
+  z_index: 5
+- border_color: '#00000000'
+  border_style: solid
+  color: '#7D7D7DFF'
+  rotation: 0
+  text_bold: false
+  text_content: e0/1 .1
+  text_font: monospace
+  text_italic: false
+  text_size: 10
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -446.0
+  y1: -110.5
+  z_index: 5
+- border_color: '#00000000'
+  border_style: solid
+  color: '#7D7D7DFF'
+  rotation: 0
+  text_bold: false
+  text_content: e0/0 .5
+  text_font: monospace
+  text_italic: false
+  text_size: 10
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -446.0
+  y1: -335.5
+  z_index: 5
+- border_color: '#00000000'
+  border_style: solid
+  color: '#2F86D6FF'
+  rotation: 0
+  text_bold: true
+  text_content: 10.70.25.0/24
+  text_font: monospace
+  text_italic: false
+  text_size: 11
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -294.0
+  y1: -366.0
+  z_index: 5
+- border_color: '#00000000'
+  border_style: solid
+  color: '#7D7D7DFF'
+  rotation: 0
+  text_bold: false
+  text_content: e0/1 .2
+  text_font: monospace
+  text_italic: false
+  text_size: 10
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -221.0
+  y1: -298.0
+  z_index: 5
+- border_color: '#00000000'
+  border_style: solid
+  color: '#7D7D7DFF'
+  rotation: 0
+  text_bold: false
+  text_content: e0/1 .5
+  text_font: monospace
+  text_italic: false
+  text_size: 10
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -371.0
+  y1: -398.0
+  z_index: 5
+- border_color: '#00000000'
+  border_style: solid
+  color: '#2F86D6FF'
+  rotation: 0
+  text_bold: true
+  text_content: 10.70.36.0/24
+  text_font: monospace
+  text_italic: false
+  text_size: 11
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: 156.0
+  y1: -541.0
+  z_index: 5
+- border_color: '#00000000'
+  border_style: solid
+  color: '#7D7D7DFF'
+  rotation: 0
+  text_bold: false
+  text_content: e0/1 .3
+  text_font: monospace
+  text_italic: false
+  text_size: 10
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: 154.0
+  y1: -385.5
+  z_index: 5
+- border_color: '#00000000'
+  border_style: solid
+  color: '#7D7D7DFF'
+  rotation: 0
+  text_bold: false
+  text_content: e0/0 .6
+  text_font: monospace
+  text_italic: false
+  text_size: 10
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: 154.0
+  y1: -660.5
+  z_index: 5
+- border_color: '#00000000'
+  border_style: solid
+  color: '#2F86D6FF'
+  rotation: 0
+  text_bold: true
+  text_content: 10.70.47.0/24
+  text_font: monospace
+  text_italic: false
+  text_size: 11
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: 456.0
+  y1: 159.0
+  z_index: 5
+- border_color: '#00000000'
+  border_style: solid
+  color: '#7D7D7DFF'
+  rotation: 0
+  text_bold: false
+  text_content: e0/1 .4
+  text_font: monospace
+  text_italic: false
+  text_size: 10
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: 454.0
+  y1: 89.5
+  z_index: 5
+- border_color: '#00000000'
+  border_style: solid
+  color: '#7D7D7DFF'
+  rotation: 0
+  text_bold: false
+  text_content: e0/0 .7
+  text_font: monospace
+  text_italic: false
+  text_size: 10
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: 454.0
+  y1: 264.5
+  z_index: 5
+- border_color: '#00000000'
+  border_style: solid
+  color: '#2F86D6FF'
+  rotation: 0
+  text_bold: true
+  text_content: 10.70.78.0/24
+  text_font: monospace
+  text_italic: false
+  text_size: 11
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: 456.0
+  y1: 509.0
+  z_index: 5
+- border_color: '#00000000'
+  border_style: solid
+  color: '#7D7D7DFF'
+  rotation: 0
+  text_bold: false
+  text_content: e0/1 .7
+  text_font: monospace
+  text_italic: false
+  text_size: 10
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: 454.0
+  y1: 439.5
+  z_index: 5
+- border_color: '#00000000'
+  border_style: solid
+  color: '#7D7D7DFF'
+  rotation: 0
+  text_bold: false
+  text_content: e0/0 .8
+  text_font: monospace
+  text_italic: false
+  text_size: 10
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: 454.0
+  y1: 614.5
+  z_index: 5
+- border_color: '#00000000'
+  border_style: solid
+  color: '#B37400FF'
+  rotation: 0
+  text_bold: false
+  text_content: Lo0 1.1.1.1/32
+  text_font: monospace
+  text_italic: false
+  text_size: 10
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -510.0
+  y1: 34.0
+  z_index: 5
+- border_color: '#00000000'
+  border_style: solid
+  color: '#B37400FF'
+  rotation: 0
+  text_bold: false
+  text_content: Lo0 2.2.2.2/32
+  text_font: monospace
+  text_italic: false
+  text_size: 10
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -210.0
+  y1: -216.0
+  z_index: 5
+- border_color: '#00000000'
+  border_style: solid
+  color: '#B37400FF'
+  rotation: 0
+  text_bold: false
+  text_content: Lo0 3.3.3.3/32
+  text_font: monospace
+  text_italic: false
+  text_size: 10
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: 90.0
+  y1: -216.0
+  z_index: 5
+- border_color: '#00000000'
+  border_style: solid
+  color: '#B37400FF'
+  rotation: 0
+  text_bold: false
+  text_content: Lo0 4.4.4.4/32
+  text_font: monospace
+  text_italic: false
+  text_size: 10
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: 390.0
+  y1: 34.0
+  z_index: 5
+- border_color: '#00000000'
+  border_style: solid
+  color: '#B37400FF'
+  rotation: 0
+  text_bold: false
+  text_content: Lo0 5.5.5.5/32
+  text_font: monospace
+  text_italic: false
+  text_size: 10
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: -510.0
+  y1: -416.0
+  z_index: 5
+- border_color: '#00000000'
+  border_style: solid
+  color: '#B37400FF'
+  rotation: 0
+  text_bold: false
+  text_content: |-
+    Lo0 6.6.6.6/32
+    Lo1 192.168.60.1/24
+    Lo2 192.168.61.1/24
+    Lo3 192.168.62.1/24
+    Lo4 192.168.63.1/24
+  text_font: monospace
+  text_italic: false
+  text_size: 10
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: 90.0
+  y1: -766.0
+  z_index: 5
+- border_color: '#00000000'
+  border_style: solid
+  color: '#B37400FF'
+  rotation: 0
+  text_bold: false
+  text_content: Lo0 7.7.7.7/32
+  text_font: monospace
+  text_italic: false
+  text_size: 10
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: 390.0
+  y1: 384.0
+  z_index: 5
+- border_color: '#00000000'
+  border_style: solid
+  color: '#B37400FF'
+  rotation: 0
+  text_bold: false
+  text_content: |-
+    Lo0 8.8.8.8/32
+    Lo1 172.20.80.1/24
+    Lo2 172.20.81.1/24
+    Lo3 172.20.82.1/24
+    Lo4 172.20.83.1/24
+  text_font: monospace
+  text_italic: false
+  text_size: 10
+  shadow_enabled: false
+  shadow_color: '#808080FF'
+  shadow_distance: 6
+  shadow_blur: 6
+  shadow_angle: 45
+  text_unit: pt
+  thickness: 1
+  type: text
+  x1: 390.0
+  y1: 734.0
+  z_index: 5
+smart_annotations: []
+nodes:
+- boot_disk_size: null
+  configuration:
+  - name: ios_config.txt
+    content: |-
+      hostname R1
+      !
+      no ip domain lookup
+      !
+      line con 0
+       exec-timeout 0 0
+       logging synchronous
+      !
+      end
+  cpu_limit: null
+  cpus: null
+  data_volume: null
+  hide_links: false
+  id: n0
+  image_definition: null
+  label: R1
+  node_definition: iol-xe
+  parameters: {}
+  priority: null
+  pyats:
+    username: null
+    password: null
+    enable_password: null
+  ram: null
+  tags: []
+  x: -450
+  y: 0
+  interfaces:
+  - id: i0
+    label: Loopback0
+    mac_address: null
+    type: loopback
+  - id: i1
+    label: Ethernet0/0
+    mac_address: null
+    type: physical
+    slot: 0
+  - id: i2
+    label: Ethernet0/1
+    mac_address: null
+    type: physical
+    slot: 1
+  - id: i3
+    label: Ethernet0/2
+    mac_address: null
+    type: physical
+    slot: 2
+  - id: i4
+    label: Ethernet0/3
+    mac_address: null
+    type: physical
+    slot: 3
+- boot_disk_size: null
+  configuration:
+  - name: ios_config.txt
+    content: |-
+      hostname R2
+      !
+      no ip domain lookup
+      !
+      line con 0
+       exec-timeout 0 0
+       logging synchronous
+      !
+      end
+  cpu_limit: null
+  cpus: null
+  data_volume: null
+  hide_links: false
+  id: n1
+  image_definition: null
+  label: R2
+  node_definition: iol-xe
+  parameters: {}
+  priority: null
+  pyats:
+    username: null
+    password: null
+    enable_password: null
+  ram: null
+  tags: []
+  x: -150
+  y: -250
+  interfaces:
+  - id: i0
+    label: Loopback0
+    mac_address: null
+    type: loopback
+  - id: i1
+    label: Ethernet0/0
+    mac_address: null
+    type: physical
+    slot: 0
+  - id: i2
+    label: Ethernet0/1
+    mac_address: null
+    type: physical
+    slot: 1
+  - id: i3
+    label: Ethernet0/2
+    mac_address: null
+    type: physical
+    slot: 2
+  - id: i4
+    label: Ethernet0/3
+    mac_address: null
+    type: physical
+    slot: 3
+- boot_disk_size: null
+  configuration:
+  - name: ios_config.txt
+    content: |-
+      hostname R3
+      !
+      no ip domain lookup
+      !
+      line con 0
+       exec-timeout 0 0
+       logging synchronous
+      !
+      end
+  cpu_limit: null
+  cpus: null
+  data_volume: null
+  hide_links: false
+  id: n2
+  image_definition: null
+  label: R3
+  node_definition: iol-xe
+  parameters: {}
+  priority: null
+  pyats:
+    username: null
+    password: null
+    enable_password: null
+  ram: null
+  tags: []
+  x: 150
+  y: -250
+  interfaces:
+  - id: i0
+    label: Loopback0
+    mac_address: null
+    type: loopback
+  - id: i1
+    label: Ethernet0/0
+    mac_address: null
+    type: physical
+    slot: 0
+  - id: i2
+    label: Ethernet0/1
+    mac_address: null
+    type: physical
+    slot: 1
+  - id: i3
+    label: Ethernet0/2
+    mac_address: null
+    type: physical
+    slot: 2
+  - id: i4
+    label: Ethernet0/3
+    mac_address: null
+    type: physical
+    slot: 3
+- boot_disk_size: null
+  configuration:
+  - name: ios_config.txt
+    content: |-
+      hostname R4
+      !
+      no ip domain lookup
+      !
+      line con 0
+       exec-timeout 0 0
+       logging synchronous
+      !
+      end
+  cpu_limit: null
+  cpus: null
+  data_volume: null
+  hide_links: false
+  id: n3
+  image_definition: null
+  label: R4
+  node_definition: iol-xe
+  parameters: {}
+  priority: null
+  pyats:
+    username: null
+    password: null
+    enable_password: null
+  ram: null
+  tags: []
+  x: 450
+  y: 0
+  interfaces:
+  - id: i0
+    label: Loopback0
+    mac_address: null
+    type: loopback
+  - id: i1
+    label: Ethernet0/0
+    mac_address: null
+    type: physical
+    slot: 0
+  - id: i2
+    label: Ethernet0/1
+    mac_address: null
+    type: physical
+    slot: 1
+  - id: i3
+    label: Ethernet0/2
+    mac_address: null
+    type: physical
+    slot: 2
+  - id: i4
+    label: Ethernet0/3
+    mac_address: null
+    type: physical
+    slot: 3
+- boot_disk_size: null
+  configuration:
+  - name: ios_config.txt
+    content: |-
+      hostname SW1
+      !
+      no ip domain lookup
+      !
+      line con 0
+       exec-timeout 0 0
+       logging synchronous
+      !
+      end
+  cpu_limit: null
+  cpus: null
+  data_volume: null
+  hide_links: false
+  id: n4
+  image_definition: null
+  label: SW1
+  node_definition: ioll2-xe
+  parameters: {}
+  priority: null
+  pyats:
+    username: null
+    password: null
+    enable_password: null
+  ram: null
+  tags: []
+  x: -150
+  y: 50
+  interfaces:
+  - id: i0
+    label: Ethernet0/0
+    mac_address: null
+    type: physical
+    slot: 0
+  - id: i1
+    label: Ethernet0/1
+    mac_address: null
+    type: physical
+    slot: 1
+  - id: i2
+    label: Ethernet0/2
+    mac_address: null
+    type: physical
+    slot: 2
+  - id: i3
+    label: Ethernet0/3
+    mac_address: null
+    type: physical
+    slot: 3
+- boot_disk_size: null
+  configuration:
+  - name: ios_config.txt
+    content: |-
+      hostname SW2
+      !
+      no ip domain lookup
+      !
+      line con 0
+       exec-timeout 0 0
+       logging synchronous
+      !
+      end
+  cpu_limit: null
+  cpus: null
+  data_volume: null
+  hide_links: false
+  id: n5
+  image_definition: null
+  label: SW2
+  node_definition: ioll2-xe
+  parameters: {}
+  priority: null
+  pyats:
+    username: null
+    password: null
+    enable_password: null
+  ram: null
+  tags: []
+  x: 150
+  y: 50
+  interfaces:
+  - id: i0
+    label: Ethernet0/0
+    mac_address: null
+    type: physical
+    slot: 0
+  - id: i1
+    label: Ethernet0/1
+    mac_address: null
+    type: physical
+    slot: 1
+  - id: i2
+    label: Ethernet0/2
+    mac_address: null
+    type: physical
+    slot: 2
+  - id: i3
+    label: Ethernet0/3
+    mac_address: null
+    type: physical
+    slot: 3
+- boot_disk_size: null
+  configuration:
+  - name: ios_config.txt
+    content: |-
+      hostname R5
+      !
+      no ip domain lookup
+      !
+      line con 0
+       exec-timeout 0 0
+       logging synchronous
+      !
+      end
+  cpu_limit: null
+  cpus: null
+  data_volume: null
+  hide_links: false
+  id: n6
+  image_definition: null
+  label: R5
+  node_definition: iol-xe
+  parameters: {}
+  priority: null
+  pyats:
+    username: null
+    password: null
+    enable_password: null
+  ram: null
+  tags: []
+  x: -450
+  y: -450
+  interfaces:
+  - id: i0
+    label: Loopback0
+    mac_address: null
+    type: loopback
+  - id: i1
+    label: Ethernet0/0
+    mac_address: null
+    type: physical
+    slot: 0
+  - id: i2
+    label: Ethernet0/1
+    mac_address: null
+    type: physical
+    slot: 1
+  - id: i3
+    label: Ethernet0/2
+    mac_address: null
+    type: physical
+    slot: 2
+  - id: i4
+    label: Ethernet0/3
+    mac_address: null
+    type: physical
+    slot: 3
+- boot_disk_size: null
+  configuration:
+  - name: ios_config.txt
+    content: |-
+      hostname R6
+      !
+      no ip domain lookup
+      !
+      line con 0
+       exec-timeout 0 0
+       logging synchronous
+      !
+      end
+  cpu_limit: null
+  cpus: null
+  data_volume: null
+  hide_links: false
+  id: n7
+  image_definition: null
+  label: R6
+  node_definition: iol-xe
+  parameters: {}
+  priority: null
+  pyats:
+    username: null
+    password: null
+    enable_password: null
+  ram: null
+  tags: []
+  x: 150
+  y: -800
+  interfaces:
+  - id: i0
+    label: Loopback0
+    mac_address: null
+    type: loopback
+  - id: i1
+    label: Ethernet0/0
+    mac_address: null
+    type: physical
+    slot: 0
+  - id: i2
+    label: Ethernet0/1
+    mac_address: null
+    type: physical
+    slot: 1
+  - id: i3
+    label: Ethernet0/2
+    mac_address: null
+    type: physical
+    slot: 2
+  - id: i4
+    label: Ethernet0/3
+    mac_address: null
+    type: physical
+    slot: 3
+- boot_disk_size: null
+  configuration:
+  - name: ios_config.txt
+    content: |-
+      hostname R7
+      !
+      no ip domain lookup
+      !
+      line con 0
+       exec-timeout 0 0
+       logging synchronous
+      !
+      end
+  cpu_limit: null
+  cpus: null
+  data_volume: null
+  hide_links: false
+  id: n8
+  image_definition: null
+  label: R7
+  node_definition: iol-xe
+  parameters: {}
+  priority: null
+  pyats:
+    username: null
+    password: null
+    enable_password: null
+  ram: null
+  tags: []
+  x: 450
+  y: 350
+  interfaces:
+  - id: i0
+    label: Loopback0
+    mac_address: null
+    type: loopback
+  - id: i1
+    label: Ethernet0/0
+    mac_address: null
+    type: physical
+    slot: 0
+  - id: i2
+    label: Ethernet0/1
+    mac_address: null
+    type: physical
+    slot: 1
+  - id: i3
+    label: Ethernet0/2
+    mac_address: null
+    type: physical
+    slot: 2
+  - id: i4
+    label: Ethernet0/3
+    mac_address: null
+    type: physical
+    slot: 3
+- boot_disk_size: null
+  configuration:
+  - name: ios_config.txt
+    content: |-
+      hostname R8
+      !
+      no ip domain lookup
+      !
+      line con 0
+       exec-timeout 0 0
+       logging synchronous
+      !
+      end
+  cpu_limit: null
+  cpus: null
+  data_volume: null
+  hide_links: false
+  id: n9
+  image_definition: null
+  label: R8
+  node_definition: iol-xe
+  parameters: {}
+  priority: null
+  pyats:
+    username: null
+    password: null
+    enable_password: null
+  ram: null
+  tags: []
+  x: 450
+  y: 700
+  interfaces:
+  - id: i0
+    label: Loopback0
+    mac_address: null
+    type: loopback
+  - id: i1
+    label: Ethernet0/0
+    mac_address: null
+    type: physical
+    slot: 0
+  - id: i2
+    label: Ethernet0/1
+    mac_address: null
+    type: physical
+    slot: 1
+  - id: i3
+    label: Ethernet0/2
+    mac_address: null
+    type: physical
+    slot: 2
+  - id: i4
+    label: Ethernet0/3
+    mac_address: null
+    type: physical
+    slot: 3
+links:
+- id: l0
+  n1: n0
+  n2: n4
+  i1: i1
+  i2: i0
+  conditioning: {}
+  label: R1-Ethernet0/0<->SW1-Ethernet0/0
+- id: l1
+  n1: n1
+  n2: n4
+  i1: i1
+  i2: i1
+  conditioning: {}
+  label: R2-Ethernet0/0<->SW1-Ethernet0/1
+- id: l2
+  n1: n2
+  n2: n5
+  i1: i1
+  i2: i0
+  conditioning: {}
+  label: R3-Ethernet0/0<->SW2-Ethernet0/0
+- id: l3
+  n1: n3
+  n2: n5
+  i1: i1
+  i2: i1
+  conditioning: {}
+  label: R4-Ethernet0/0<->SW2-Ethernet0/1
+- id: l4
+  n1: n4
+  n2: n5
+  i1: i3
+  i2: i3
+  conditioning: {}
+  label: SW1-Ethernet0/3<->SW2-Ethernet0/3
+- id: l5
+  n1: n0
+  n2: n6
+  i1: i2
+  i2: i1
+  conditioning: {}
+  label: R1-Ethernet0/1<->R5-Ethernet0/0
+- id: l6
+  n1: n1
+  n2: n6
+  i1: i2
+  i2: i2
+  conditioning: {}
+  label: R2-Ethernet0/1<->R5-Ethernet0/1
+- id: l7
+  n1: n2
+  n2: n7
+  i1: i2
+  i2: i1
+  conditioning: {}
+  label: R3-Ethernet0/1<->R6-Ethernet0/0
+- id: l8
+  n1: n3
+  n2: n8
+  i1: i2
+  i2: i1
+  conditioning: {}
+  label: R4-Ethernet0/1<->R7-Ethernet0/0
+- id: l9
+  n1: n8
+  n2: n9
+  i1: i2
+  i2: i1
+  conditioning: {}
+  label: R7-Ethernet0/1<->R8-Ethernet0/0
+lab:
+  description: 'Review lab: four-router DR/BDR election over two switches, area-wide MD5 authentication, a totally stubby area with two ABRs and default-cost, a totally NSSA with external summary, and an authenticated virtual link.'
+  notes: "# OSPF Lab 7 - DR Election, Dual-ABR Stub, Totally NSSA & MD5 VL\n\n**ENARSI 300-410 exam topics:** 1.10 a-d (OSPF neighbors & authentication, network/area/router types, virtual link, path preference), 1.5 (summarization)\n\n**Nodes:** 8 x IOL XE router + 2 x IOL-L2 switch\n\n## Scenario\n\nA **review** of OSPF Labs 1 and 2 on a bigger backbone: **four** routers share the area 0 LAN (VLAN 100 across SW1 and SW2), and every one of them is an ABR.\n\n* **Area 1** (R5) is a branch with **two** ABRs (R1 and R2). It only needs a default route, and R1 must be the preferred exit.\n* **Area 2** (R6) has an ASBR with four external networks, but should receive nothing except a default route.\n* **Area 4** (R8) was added behind area 3 and doesn't touch area 0.\n* The backbone uses **area-wide MD5 authentication**, which has a side effect you'll have to deal with.\n\n## Topology\n\nThe topology, subnets and interface numbers are drawn on the lab canvas.\n\n## Addressing\n\n| Device | Interface | Connects to | IPv4 | IPv6 | Notes |\n|---|---|---|---|---|---|\n| R1 | Loopback0 | - | 1.1.1.1/32 | - | Area 0 |\n| R1 | Ethernet0/0 | SW1 e0/0 | 10.70.0.1/24 | - | Area 0 LAN |\n| R1 | Ethernet0/1 | R5 e0/0 | 10.70.15.1/24 | - | Area 1 |\n| R2 | Loopback0 | - | 2.2.2.2/32 | - | Area 0 |\n| R2 | Ethernet0/0 | SW1 e0/1 | 10.70.0.2/24 | - | Area 0 LAN |\n| R2 | Ethernet0/1 | R5 e0/1 | 10.70.25.2/24 | - | Area 1 |\n| R3 | Loopback0 | - | 3.3.3.3/32 | - | Area 0 |\n| R3 | Ethernet0/0 | SW2 e0/0 | 10.70.0.3/24 | - | Area 0 LAN |\n| R3 | Ethernet0/1 | R6 e0/0 | 10.70.36.3/24 | - | Area 2 |\n| R4 | Loopback0 | - | 4.4.4.4/32 | - | Area 0 |\n| R4 | Ethernet0/0 | SW2 e0/1 | 10.70.0.4/24 | - | Area 0 LAN |\n| R4 | Ethernet0/1 | R7 e0/0 | 10.70.47.4/24 | - | Area 3 |\n| SW1 | Vlan100 | - | 10.70.0.251/24 | - | management SVI, VLAN 100 |\n| SW1 | Ethernet0/0 | R1 e0/0 | - | - | access VLAN 100 |\n| SW1 | Ethernet0/1 | R2 e0/0 | - | - | access VLAN 100 |\n| SW1 | Ethernet0/3 | SW2 e0/3 | - | - | 802.1Q trunk, native 999, allowed 100,999 |\n| SW1 | Ethernet0/2 | - | - | - | unused - VLAN 999, shut |\n| SW2 | Vlan100 | - | 10.70.0.252/24 | - | management SVI, VLAN 100 |\n| SW2 | Ethernet0/0 | R3 e0/0 | - | - | access VLAN 100 |\n| SW2 | Ethernet0/1 | R4 e0/0 | - | - | access VLAN 100 |\n| SW2 | Ethernet0/3 | SW1 e0/3 | - | - | 802.1Q trunk, native 999, allowed 100,999 |\n| SW2 | Ethernet0/2 | - | - | - | unused - VLAN 999, shut |\n| R5 | Loopback0 | - | 5.5.5.5/32 | - | Area 1 |\n| R5 | Ethernet0/0 | R1 e0/1 | 10.70.15.5/24 | - | Area 1 |\n| R5 | Ethernet0/1 | R2 e0/1 | 10.70.25.5/24 | - | Area 1 |\n| R6 | Loopback0 | - | 6.6.6.6/32 | - | Area 2 |\n| R6 | Loopback1 | - | 192.168.60.1/24 | - | External |\n| R6 | Loopback2 | - | 192.168.61.1/24 | - | External |\n| R6 | Loopback3 | - | 192.168.62.1/24 | - | External |\n| R6 | Loopback4 | - | 192.168.63.1/24 | - | External |\n| R6 | Ethernet0/0 | R3 e0/1 | 10.70.36.6/24 | - | Area 2 |\n| R7 | Loopback0 | - | 7.7.7.7/32 | - | Area 3 |\n| R7 | Ethernet0/0 | R4 e0/1 | 10.70.47.7/24 | - | Area 3 |\n| R7 | Ethernet0/1 | R8 e0/0 | 10.70.78.7/24 | - | Area 4 |\n| R8 | Loopback0 | - | 8.8.8.8/32 | - | Area 4 |\n| R8 | Loopback1 | - | 172.20.80.1/24 | - | Area 4 |\n| R8 | Loopback2 | - | 172.20.81.1/24 | - | Area 4 |\n| R8 | Loopback3 | - | 172.20.82.1/24 | - | Area 4 |\n| R8 | Loopback4 | - | 172.20.83.1/24 | - | Area 4 |\n| R8 | Ethernet0/0 | R7 e0/1 | 10.70.78.8/24 | - | Area 4 |\n\n## Starting state\n\nEvery router and switch boots with only a hostname, `no ip domain lookup` and console line settings. **All interfaces are shut down and unaddressed.** Configure everything from the table above, and remember `no shutdown`.\n\n## Tasks\n\n### Task S - Layer 2 switching (do this first)\nThe shared segment runs through SW1 and SW2 (IOL-L2). Until they're configured, the routers on it can't reach each other.\n1. On every switch: VTP **transparent** mode and **rapid-PVST+**.\n2. Create **VLAN 100** named `AREA0-LAN` and **VLAN 999** named `PARKING`.\n3. Router-facing ports (see the addressing table): **access** ports\
+    \ in VLAN 100, with **PortFast**.\n4. Unused ports: access VLAN 999 and **administratively down**.\n5. SW1 e0/3 \u2194 SW2 e0/3: a static **802.1Q trunk** (no DTP negotiation), **native VLAN 999**, allowing only VLANs **100 and 999**.\n6. Make **SW1** the root bridge for VLANs 100 and 999 with priority **4096**.\n7. Give each switch a management **SVI in VLAN 100** using the address in the table, and check you can ping the routers on the segment once Task 1 is done.\n*Questions:* why is the native VLAN moved to an unused VLAN, and why disable DTP on the trunk?\n\n\n### Task 1 - Addressing\nConfigure all router interfaces from the table and bring them up. Verify that R1-R4 can ping each other across the switches.\n\n### Task 2 - OSPF baseline\n1. OSPF process 1 on every router, router ID = Loopback0. Use **interface-level** commands (`ip ospf 1 area X`) instead of `network` statements.\n2. Put every interface in the area from the Notes column. R6's Loopback1-4 must **not** be in OSPF. R8's Loopback1-4 must be advertised as /24.\n3. Every router-to-router link outside the LAN must form its adjacency **without** a DR/BDR election.\n\n### Task 3 - DR election on a four-router LAN\n1. **R1** is the DR and **R2** the BDR. **R3 and R4** must never become DR or BDR.\n2. Prove it from **R3's** point of view (`show ip ospf neighbor`). How many FULL and how many 2WAY neighbors does R3 have, and why?\n3. *Question:* which OSPF multicast addresses do DROTHERs and the DR/BDR use to send LSUs on this LAN?\n\n### Task 4 - Area-wide MD5 authentication\n1. Enable **MD5 authentication for the whole of area 0** at the process level on R1-R4, with key 1 = `BACKBONE` on the LAN interfaces.\n2. Verify all LAN adjacencies come back up.\n\n### Task 5 - Virtual link with authentication\n1. Area 4 doesn't touch area 0. Build a virtual link between R4 and R7.\n2. Check `show ip ospf virtual-links` on R4. Is the virtual link up? Use the authentication state it shows to explain why, and fix it **on the virtual link itself** with MD5 key 1 = `VLINK`.\n3. Verify that R1 can reach R8's loopbacks.\n4. *Question:* could you have built this virtual link through area 1 or area 2 instead? Why not?\n\n### Task 6 - Totally stubby area with two ABRs\n1. Make **area 1** totally stubby.\n2. Check R5's routing table: how many default routes does it have, and from where?\n3. Make R5 prefer the default route via **R1**, by changing only what **R2** advertises (not interface costs).\n4. Verify the cost of each default route on R5 (`show ip ospf database summary 0.0.0.0`).\n\n### Task 7 - Totally NSSA\n1. Make **area 2** a **totally NSSA**. R6 redistributes **only** its Loopback1-4 as E2 externals, using a route map.\n2. R6 must end up with **one** default route and its own intra-area routes, and nothing else from OSPF.\n3. Advertise the four external networks into the backbone as **one** route, configured on the correct router.\n4. Verify on R6 (route table and LSDB), on R3 (translator) and on R1.\n\n### Task 8 - Inter-area summary\n1. Summarize R8's Loopback1-4 into **one** route towards the backbone, on the correct router.\n2. Verify on R1, R5 and R6. Which of them see the summary, and why?\n\n## When you finish\n\n- Save with `copy running-config startup-config` (or `wr`) on every router **before** you stop the lab.\n- Check your work against `solutions/VERIFICATION.md`, or paste your `show run` and verification output to Claude for grading."
+  title: OSPF Lab 7 - DR Election, Dual-ABR Stub, Totally NSSA & MD5 VL
+  node_staging:
+    enabled: false
+    start_remaining: true
+    abort_on_failure: false
+  version: 0.3.2
