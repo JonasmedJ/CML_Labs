@@ -1,0 +1,67 @@
+# OSPF Lab 2 - Non-Broadcast, Dual-ABR Stub & Totally NSSA - Verification & answers
+
+## Task S - Layer 2 switching
+- `show vlan brief` → VLAN 30 with the router-facing ports, VLAN 999 (PARKING) with the unused ports.
+- `show interfaces status` → unused ports *disabled*; router ports *connected* once both ends are up.
+- `show spanning-tree vlan 30` → mode *rstp*; router ports show as **Edge** (PortFast).
+- `show mac address-table vlan 30` → one MAC per connected router (learned on its access port).
+- **Answer:** PortFast moves the port straight to forwarding (no listening/learning delay), so the routing protocol's hellos aren't held up for ~30 s. It's safe because a router port never creates a bridging loop. Use BPDU Guard on edge ports facing untrusted devices.
+
+
+> Costs: with `auto-cost reference-bandwidth 10000`, an IOL Ethernet interface (10 Mbps) has cost **1000** and a loopback has cost **1**.
+
+## Task 1b - Link-local addresses
+- Each IPv6 Ethernet interface has `ipv6 address FE80::X link-local` (X = router number). `show ipv6 interface brief` → e.g. *Ethernet0/0 [up/up] FE80::1, 2001:DB8:...*.
+- From now on, IPv6 IGP neighbor tables and next hops show the **readable** link-local of the neighbor: `show ipv6 route` → `via FE80::2, Ethernet0/0`.
+  EIGRP and OSPFv3 neighbor tables and IS-IS IPv6 next hops use the link-local address too.
+- **Answers:** a link-local address is only valid on **one link** (scope link-local), and routers never forward packets sourced from or destined to FE80::/10.
+  So it only has to be unique **per link**, and Duplicate Address Detection runs per link. The same FE80::1 on several interfaces is therefore fine.
+  IGPs exchange packets and learn next hops on the local link, so they use the **link-local** address of the neighbor. Because a link-local address on its own
+  is ambiguous (it could exist on any link), it's always paired with the **outgoing interface**.
+
+## Task 3 - Non-broadcast
+- R1 `show ip ospf interface e0/3` → *Network Type NON_BROADCAST, Cost: 1000*, *Timer intervals configured, Hello 30, Dead 120*,
+  *Designated Router (ID) 10.255.0.1*. *Message digest authentication enabled, Youngest key id is 1*.
+- R1 `show ip ospf neighbor` → 10.255.0.6 and 10.255.0.7 **FULL/DROTHER** on e0/3. R6/R7 show R1 as **FULL/DR**.
+- `neighbor` statements are needed on the router(s) **eligible to become DR**: only R1 here (R6/R7 have priority 0).
+  `show ip ospf neighbor` on R1 lists them even before hellos are received (state ATTEMPT/DOWN).
+- **Answer:** non-broadcast uses **hello 30 s / dead 120 s**, and the **wait timer** (= dead interval) delays DR election, so adjacencies take up to 2 minutes.
+
+## Task 4 - Stub with two ABRs
+- R4 `show ip route ospf` →
+  - **O*IA 0.0.0.0/0 via 10.0.24.2** (cost 1000 + 1 = 1001). The default via R3 costs 1000 + 50 = 1050, so it isn't installed.
+  - O IA routes for area 0, area 20 and area 30 networks (10.255.0.x, 10.0.12.0, 10.0.15.0, 10.0.30.0, ...).
+  - **No O E1/E2 routes** (stub areas block type-5 LSAs, so no 172.25.x and no 203.0.113.0).
+- R4 `show ip ospf database summary 0.0.0.0` → two type-3 LSAs, from 10.255.0.2 (metric 1) and 10.255.0.3 (metric 50).
+- R1 `show ip route 10.4.0.0 255.255.252.0` → **O IA 10.4.0.0/22** (equal-cost via R2 and R3). The /24s do not appear outside area 10.
+
+## Task 5 - Totally NSSA
+- R1: `area 20 nssa no-summary`. R5: `area 20 nssa` + `redistribute static subnets`.
+- R5 `show ip route ospf` → only **O*IA 0.0.0.0/0 via 10.0.15.1**.
+- R1 `show ip route ospf | include N2` → **O N2 172.25.0.0/24, 172.25.1.0/24**.
+- R2 `show ip ospf database external` → 172.25.0.0 / 172.25.1.0 with *Advertising Router: 10.255.0.1* (R1 translated them).
+
+## Task 6 - Internet edge
+- R7: `default-information originate always metric-type 1` + `redistribute connected subnets route-map R7-LO1`.
+- R1 `show ip route 0.0.0.0` → **O*E1** via 10.0.30.7. R1 `show ip route 203.0.113.0` → **O E2**.
+- R2/R3 also have **O*E1** defaults. R4 doesn't (stub), and R5 doesn't (it uses R1's type-3 default).
+
+## Task 7 - Filter-list
+- R1: `area 30 filter-list prefix NO-AREA10-LINKS in`.
+- R6 `show ip route ospf` → **no 10.0.24.0/24 or 10.0.34.0/24**, but 10.4.0.0/22, 10.255.0.x, 10.0.12.0 etc. are present.
+- R6 `show ip ospf database summary 10.0.24.0` → nothing (the type-3 LSA was never created for area 30).
+
+## Task 8 - OSPFv3 traditional
+- `show ipv6 ospf neighbor` on R2 → R1 (area 0), R4 (area 10).
+- R4 `show ipv6 route ospf` → **OI ::/0** plus OI routes to 2001:db8:b::1, ::2, ::3 and the area 0 links.
+- R4 `ping 2001:db8:b::1` → success.
+
+## Task 9 - Answers
+1. Area 10 (stub): types **1, 2, 3** (incl. the type-3 defaults), no 4/5. Area 20 (totally NSSA): **1, 2, 7** and a single **type-3 default**.
+   Area 30 (normal): **1, 2, 3, 5**. R7 is an ASBR *inside* area 30, so no type-4 is needed there. R1 creates a **type-4** for R7 in area 0.
+2. Totally NSSA (`no-summary`) replaces all type-3 LSAs with a **type-3 default**, as a totally stubby area does. `nssa default-information-originate`
+   only adds a **type-7** default (O*N2) and keeps the other type-3 LSAs.
+3. **E1** = external metric + internal cost to the ASBR, so routers choose the closest exit. **E2** keeps the external metric only (ties are broken by
+   the forward metric). With one ASBR the path is the same, but the E1 metric shown grows with distance.
+4. `area range` (on ABR) and `area filter-list` (on ABR) change which **type-3 LSAs** are created, so they affect the LSDB of the other area.
+   `distribute-list in` only filters what goes **into the local routing table**. The LSDB is unchanged and LSAs still flood.
